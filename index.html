@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HYOSITIVE — Hyosik Joo</title>
+  <meta name="description" content="HYOSITIVE — Idea → Domain → Something Bigger. Personal landing page for Hyosik Joo (Hyositive)." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="HYOSITIVE — Hyosik Joo" />
+  <meta property="og:description" content="Idea → Domain → Something Bigger." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/logo.png" />
+  <meta property="og:url" content="https://hyositive.com" />
+  <meta name="theme-color" content="#0EA5FF" />
+  <style>
+    :root{
+      --bg:#0b0e13;
+      --card:#10151f;
+      --text:#e8eef7;
+      --muted:#9fb3c8;
+      --accent:#0ea5ff; /* azure-ish */
+      --ring: rgba(14,165,255,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text); background: radial-gradient(1200px 800px at 80% -40%, rgba(14,165,255,.10), transparent 60%),
+                          radial-gradient(1000px 600px at -20% 120%, rgba(14,165,255,.12), transparent 60%),
+                          var(--bg);
+    }
+    .container{max-width:1000px; margin:0 auto; padding:40px 20px}
+    header{display:flex; align-items:center; gap:18px;}
+    header img{width:56px; height:56px; display:block; border-radius:14px; background:#fff;}
+    header h1{margin:0; font-size:28px; letter-spacing:.5px}
+    header .tag{display:inline-flex; align-items:center; gap:6px; padding:6px 10px; border:1px solid rgba(232,238,247,.08); border-radius:999px; color:var(--muted); font-size:12px}
+    .hero{margin:48px 0 28px}
+    .hero h2{margin:.25rem 0; font-weight:700; font-size:40px; line-height:1.12}
+    .hero p{margin-top:8px; color:var(--muted); font-size:16px}
+    .cta{display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 40px}
+    .btn{appearance:none; border:1px solid rgba(232,238,247,.10); background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)); color:var(--text); padding:12px 16px; border-radius:12px; text-decoration:none; font-weight:600; display:inline-flex; align-items:center; gap:10px}
+    .btn:hover{border-color:rgba(232,238,247,.18)}
+    .btn.primary{background: linear-gradient(180deg, rgba(14,165,255,.25), rgba(14,165,255,.14)); border-color: rgba(14,165,255,.45); box-shadow: 0 8px 30px var(--ring)}
+    .grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){
+      header{flex-direction:column; align-items:flex-start}
+      header img{width:64px; height:64px}
+      .hero h2{font-size:32px}
+      .grid{grid-template-columns:1fr}
+    }
+    .card{padding:18px; background:var(--card); border:1px solid rgba(232,238,247,.06); border-radius:16px}
+    .card h3{margin:4px 0 6px; font-size:16px}
+    .card p{margin:0; color:var(--muted); font-size:14px}
+    footer{margin:48px 0 8px; color:var(--muted); font-size:13px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--ring)}
+    .pill{display:inline-flex;align-items:center;gap:8px;background:rgba(14,165,255,.12); border:1px solid rgba(14,165,255,.35); color:#cfeaff; padding:8px 12px; border-radius:999px; font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <!-- Replace /logo.png with your logo filename; keep ~1:1 aspect for best look -->
+      <img src="/logo.png" alt="HYOSITIVE logo" />
+      <div>
+        <h1>HYOSITIVE — Hyosik Joo</h1>
+        <span class="tag"><span class="dot"></span> Idea → Domain → Something Bigger</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h2>Hello! I’m Hyosik (Hyositive).</h2>
+      <p>Senior Software Engineer @ Chartmetric. I build data-heavy web apps and tools. This is my home base on the internet.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://www.linkedin.com/in/hyositive" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <a class="btn" href="https://medium.com/@hyositive" target="_blank" rel="noopener">Read on Medium</a>
+        <a class="btn" href="https://blog.hyositive.com" target="_blank" rel="noopener">Blog (KR)</a>
+        <a class="btn" href="mailto:hyositive@gmail.com">Email</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>Hyositive Links</h3>
+        <p>A curated list of my work, posts, talks, and projects — coming soon.</p>
+      </article>
+      <article class="card">
+        <h3>Short Links</h3>
+        <p>Personal url shortener under <strong>go.hyositive.com</strong> for clean shareable links.</p>
+      </article>
+      <article class="card">
+        <h3>Experiments</h3>
+        <p>Playground for data, ClickHouse, and AI demos under <strong>labs.hyositive.com</strong>.</p>
+      </article>
+    </section>
+
+    <footer>
+      <div class="pill">HYOSITIVE Journey — ongoing</div>
+      <div style="margin-top:10px">© <span id="y"></span> Hyosik Joo. Built with Cloudflare Pages.</div>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
